@@ -1,12 +1,30 @@
 {
- "generated_at": "2026-12-10T08:11:59Z",
+ "generated_at": "2026-12-11T02:01:22Z",
  "n_markets": 0,
  "n_queries": 86,
- "n_series": 9,
+ "n_series": 0,
  "series_mode": "tokens=20",
- "elapsed_s": 21.2,
+ "elapsed_s": 381.3,
  "errors": [
   "volume24hr offset=0: HTTP Error 406: Not Acceptable",
-  "volume offset=0: HTTP Error 406: Not Acceptable"
+  "volume offset=0: HTTP Error 406: Not Acceptable",
+  "token 111061902544 1w: HTTP Error 410: Gone",
+  "token 111061902544 max: HTTP Error 410: Gone",
+  "token 551597227614 1w: HTTP Error 410: Gone",
+  "token 551597227614 max: HTTP Error 410: Gone",
+  "token 837834894546 1w: HTTP Error 410: Gone",
+  "token 837834894546 max: HTTP Error 410: Gone",
+  "token 837834894546 1w: HTTP Error 410: Gone",
+  "token 837834894546 max: HTTP Error 410: Gone",
+  "token 124036029200 1w: HTTP Error 410: Gone",
+  "token 124036029200 max: HTTP Error 410: Gone",
+  "token 124036029200 1w: HTTP Error 410: Gone",
+  "token 124036029200 max: HTTP Error 410: Gone",
+  "token 124036029200 1w: HTTP Error 410: Gone",
+  "token 124036029200 max: HTTP Error 410: Gone",
+  "token 124036029200 1w: HTTP Error 410: Gone",
+  "token 124036029200 max: HTTP Error 410: Gone",
+  "token 998783935239 1w: HTTP Error 410: Gone",
+  "token 998783935239 max: HTTP Error 410: Gone"
  ]
 }
